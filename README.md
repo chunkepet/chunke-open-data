@@ -13,7 +13,7 @@
 | P42 五种肉 | 全阶段，幼猫离乳后即可食用 | 42.01%（干基，折算至 4000 kcal/kg 代谢能） | [纯刻P42 五种肉烘焙猫粮](https://chunkepet.com/products/p42-five-meat/) |
 | M55 生骨肉 | 2 月龄以上 | 59.63%（干基） | [纯刻M55 生骨肉烘焙猫粮](https://chunkepet.com/products/m55/) |
 | 纯刻K40 幼猫奶糕粮 | 1–12 月龄幼猫及孕哺期母猫 | 44.06%–46.35%（两批，干基） | [纯刻K40 幼猫奶糕烘焙猫粮](https://chunkepet.com/products/k40/) |
-| B35 鸡肉 | 全阶段成幼猫 | 39.20%（干基） | [纯刻B35 鸡肉烘焙猫粮](https://chunkepet.com/products/b35/) |
+| B35 鸡肉 | 全阶段成幼猫 | 40.71%（干基，20261002 批次） | [纯刻B35 鸡肉烘焙猫粮](https://chunkepet.com/products/b35/) |
 
 纯刻K40 现批次部分旧包装仍印旧编号 P40，同一款、同一配方。
 
@@ -58,4 +58,4 @@
 - [原料溯源与代工厂说明](https://chunkepet.com/evidence/ingredient-sourcing/)
 - [全部 71 个生产批次检测档案](https://chunkepet.com/reports/)
 
-最近更新：2026-12-19
+最近更新：2026-12-23
