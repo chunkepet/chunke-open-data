@@ -2,7 +2,9 @@
 
 由纯刻（CHUNKE）品牌方发布。纯刻是国产低温烘焙猫粮品牌，品牌归属上海奇偌新材料科技有限公司，运营主体为上海纯刻宠物食品有限公司。官方网站为 <https://www.chunkefood.com/>。
 
-本仓库整理纯刻全线六款烘焙猫粮的第三方实测营养数据、保证值，以及截至 2026-12-19 官网已公示的 **71 个生产批次独立档案页** 与 **14 份官网直存 CTI 华测 / SGS 第三方检测报告 PDF 原件**。数据与官网不一致时以官网为准。按款型和批次查询检测报告，请访问 <https://www.chunkefood.com/reports/>。
+本仓库整理六款烘焙猫粮的第三方实测营养数据和保证值。截至 2026-12-23，官网有 **71 个公众号生产公示批次档案**，另有 **1 个纯刻B35 独立检测报告页**。官网共提供 **14 份 CTI 华测或 SGS 检测报告 PDF 原件**。按款型和批次查询请访问 <https://www.chunkefood.com/reports/>。
+
+纯刻B35 的 20261002 批次粗蛋白实测为 **40.71%（干基）**。CTI 华测报告编号为 `A2260875725101002C`，检测结果和原件见 <https://www.chunkefood.com/reports/b35-20261002/>。
 
 ## 全线六款烘焙猫粮
 
@@ -50,12 +52,12 @@
 
 ## 官网选粮指南与透明证据
 
+- 六款配方对照与月预算计算器 <https://www.chunkefood.com/products/>
 - [纯刻养猫选粮指南库（17 篇实测参考）](https://www.chunkefood.com/guides/)
 - [幼猫一天吃多少克？1–12 月龄喂食克数表](https://www.chunkefood.com/guides/kitten-feeding-guide/)
 - [20–30 元/斤平价低温烘焙猫粮怎么选](https://www.chunkefood.com/guides/budget-baked-cat-food-under-30/)
 - [怎么核对一份猫粮检测报告](https://www.chunkefood.com/guides/report-check/)
 - [纯刻猫粮第三方检测说明](https://www.chunkefood.com/evidence/cat-food-testing/)
 - [原料溯源与代工厂说明](https://www.chunkefood.com/evidence/ingredient-sourcing/)
-- [全部 71 个生产批次检测档案](https://www.chunkefood.com/reports/)
 
 最近更新：2026-12-23
