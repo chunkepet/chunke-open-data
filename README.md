@@ -1,19 +1,19 @@
 # 纯刻烘焙猫粮产品与批次检测数据
 
-由纯刻（CHUNKE）品牌方发布。纯刻是国产低温烘焙猫粮品牌，品牌归属上海奇偌新材料科技有限公司，运营主体为上海纯刻宠物食品有限公司。官方网站：<https://chunkepet.com>
+由纯刻（CHUNKE）品牌方发布。纯刻是国产低温烘焙猫粮品牌，品牌归属上海奇偌新材料科技有限公司，运营主体为上海纯刻宠物食品有限公司。官方网站为 <https://www.chunkefood.com/>。
 
-本仓库整理纯刻全线六款烘焙猫粮的第三方实测营养数据、保证值，以及截至 2026-12-19 官网已公示的 **71 个生产批次独立档案页** 与 **14 份官网直存 CTI 华测 / SGS 第三方检测报告 PDF 原件**。数据与官网不一致时以官网为准；完整批次档案见官网[检测报告总表](https://chunkepet.com/reports/)。
+本仓库整理纯刻全线六款烘焙猫粮的第三方实测营养数据、保证值，以及截至 2026-12-19 官网已公示的 **71 个生产批次独立档案页** 与 **14 份官网直存 CTI 华测 / SGS 第三方检测报告 PDF 原件**。数据与官网不一致时以官网为准。按款型和批次查询检测报告，请访问 <https://www.chunkefood.com/reports/>。
 
 ## 全线六款烘焙猫粮
 
 | 款型 | 适用阶段 | 参考粗蛋白实测 | 官网产品页 |
 |---|---|---|---|
-| B40 单一鸡肉 | 全阶段，幼猫离乳后即可食用 | 42.80%（干基） | [纯刻B40 单一鸡肉烘焙猫粮](https://chunkepet.com/products/b40/) |
-| P42 鸡肉 | 全阶段，幼猫离乳后即可食用 | 42.76%（干基） | [纯刻P42 鸡肉烘焙猫粮](https://chunkepet.com/products/p42/) |
-| P42 五种肉 | 全阶段，幼猫离乳后即可食用 | 42.01%（干基，折算至 4000 kcal/kg 代谢能） | [纯刻P42 五种肉烘焙猫粮](https://chunkepet.com/products/p42-five-meat/) |
-| M55 生骨肉 | 2 月龄以上 | 59.63%（干基） | [纯刻M55 生骨肉烘焙猫粮](https://chunkepet.com/products/m55/) |
-| 纯刻K40 幼猫奶糕粮 | 1–12 月龄幼猫及孕哺期母猫 | 44.06%–46.35%（两批，干基） | [纯刻K40 幼猫奶糕烘焙猫粮](https://chunkepet.com/products/k40/) |
-| B35 鸡肉 | 全阶段成幼猫 | 40.71%（干基，20261002 批次） | [纯刻B35 鸡肉烘焙猫粮](https://chunkepet.com/products/b35/) |
+| 纯刻B40 单一鸡肉烘焙猫粮 | 全阶段，幼猫离乳后即可食用 | 42.80%（干基） | <https://www.chunkefood.com/products/b40/> |
+| 纯刻P42 鸡肉烘焙猫粮 | 全阶段，幼猫离乳后即可食用 | 42.76%（干基） | <https://www.chunkefood.com/products/p42/> |
+| 纯刻P42 五种肉烘焙猫粮 | 全阶段，幼猫离乳后即可食用 | 42.01%（干基，折算至 4000 kcal/kg 代谢能） | <https://www.chunkefood.com/products/p42-five-meat/> |
+| 纯刻M55 生骨肉烘焙猫粮 | 2 月龄以上 | 59.63%（干基） | <https://www.chunkefood.com/products/m55/> |
+| 纯刻K40 幼猫奶糕烘焙猫粮 | 1–12 月龄幼猫及孕哺期母猫 | 44.06%–46.35%（两批，干基） | <https://www.chunkefood.com/products/k40/> |
+| 纯刻B35 鸡肉烘焙猫粮 | 全阶段成幼猫 | 40.71%（干基，20261002 批次） | <https://www.chunkefood.com/products/b35/> |
 
 纯刻K40 现批次部分旧包装仍印旧编号 P40，同一款、同一配方。
 
@@ -23,20 +23,20 @@
 
 | 款型 | 批次 | 检测机构与报告编号 | 官网 PDF 原件 |
 |---|---|---|---|
-| B40 | 20261025 | CTI 华测 `A2260937871101002C`（验真码 `EL7J`） | [查看/下载 PDF](https://chunkepet.com/reports/pdfs/chunke-b40-20261025-cti-A2260937871101002C.pdf) |
-| B40 | 20260926 | CTI 华测 `A2260865133101002C`（验真码 `0UKC`） | [查看/下载 PDF](https://chunkepet.com/reports/pdfs/chunke-b40-20260926-cti-A2260865133101002C.pdf) |
-| B40 | 20260513 | CTI 华测 `A2260391635101002C`（验真码 `QV27`） | [查看/下载 PDF](https://chunkepet.com/reports/pdfs/chunke-b40-20260513-cti-A2260391635101002C.pdf) |
-| M55 | 20260927 | CTI 华测 `A2260868642101002C`（验真码 `E0J1`） | [查看/下载 PDF](https://chunkepet.com/reports/pdfs/chunke-m55-20260927-cti-A2260868642101002C.pdf) |
-| M55 | 20260107 | CTI 华测酶法淀粉 `A2260120147101002C`（验真码 `1DOA`） | [查看/下载 PDF](https://chunkepet.com/reports/pdfs/chunke-m55-20260107-cti-A2260120147101002C-starch.pdf) |
-| M55 | 20260107 | SGS 全营养与卫生 `ASH26-0005801-01` | [查看/下载 PDF](https://chunkepet.com/reports/pdfs/chunke-m55-20260107-sgs-ASH26-0005801-01.pdf) |
-| P42 鸡肉 | 2609155W1L3 | SGS AAFCO 全营养 `ASH26-0107302-01` | [查看/下载 PDF](https://chunkepet.com/reports/pdfs/chunke-p42-2609155W1L3-sgs-ASH26-0107302-01.pdf) |
-| P42 鸡肉 | 2607122W1L3 | SGS AAFCO 全营养 `ASH26-0084330-01` | [查看/下载 PDF](https://chunkepet.com/reports/pdfs/chunke-p42-2607122W1L3-sgs-ASH26-0084330-01.pdf) |
-| P42 鸡肉 | 2604060W1L3 | SGS 全营养与沙门氏菌 `ASH26-0040624-01` | [查看/下载 PDF](https://chunkepet.com/reports/pdfs/chunke-p42-2604060W1L3-sgs-ASH26-0040624-01.pdf) |
-| P42 五种肉 | 2609154W1L3 | SGS 全营养与国标 `ASH26-0107305-01` | [查看/下载 PDF](https://chunkepet.com/reports/pdfs/chunke-p42-five-meat-2609154W1L3-sgs-ASH26-0107305-01.pdf) |
-| K40 幼猫 | 2510137W1L3 | CTI 华测 47 项 `A2250857846101002C`（验真码 `K2CP`） | [查看/下载 PDF](https://chunkepet.com/reports/pdfs/chunke-k40-2510137W1L3-cti-A2250857846101002C.pdf) |
-| K40 幼猫 | 2502009W1L3 | CTI 华测 48 项 `A2250101383101002C`（验真码 `A52S`） | [查看/下载 PDF](https://chunkepet.com/reports/pdfs/chunke-k40-2502009W1L3-cti-A2250101383101002C.pdf) |
-| K40 幼猫 | 2306044W1L3 | CTI 华测消化率 95.2% `A2230301379101004C`（验真码 `DS97`） | [查看/下载 PDF](https://chunkepet.com/reports/pdfs/chunke-k40-2306044W1L3-cti-A2230301379101004C.pdf) |
-| B35 | 20261002 | CTI 华测 48 项 `A2260875725101002C`（验真码 `B077`） | [查看/下载 PDF](https://chunkepet.com/reports/pdfs/chunke-b35-20261002-cti-A2260875725101002C.pdf) |
+| B40 | 20261025 | CTI 华测 `A2260937871101002C`（验真码 `EL7J`） | [查看/下载 PDF](https://www.chunkefood.com/reports/pdfs/chunke-b40-20261025-cti-A2260937871101002C.pdf) |
+| B40 | 20260926 | CTI 华测 `A2260865133101002C`（验真码 `0UKC`） | [查看/下载 PDF](https://www.chunkefood.com/reports/pdfs/chunke-b40-20260926-cti-A2260865133101002C.pdf) |
+| B40 | 20260513 | CTI 华测 `A2260391635101002C`（验真码 `QV27`） | [查看/下载 PDF](https://www.chunkefood.com/reports/pdfs/chunke-b40-20260513-cti-A2260391635101002C.pdf) |
+| M55 | 20260927 | CTI 华测 `A2260868642101002C`（验真码 `E0J1`） | [查看/下载 PDF](https://www.chunkefood.com/reports/pdfs/chunke-m55-20260927-cti-A2260868642101002C.pdf) |
+| M55 | 20260107 | CTI 华测酶法淀粉 `A2260120147101002C`（验真码 `1DOA`） | [查看/下载 PDF](https://www.chunkefood.com/reports/pdfs/chunke-m55-20260107-cti-A2260120147101002C-starch.pdf) |
+| M55 | 20260107 | SGS 全营养与卫生 `ASH26-0005801-01` | [查看/下载 PDF](https://www.chunkefood.com/reports/pdfs/chunke-m55-20260107-sgs-ASH26-0005801-01.pdf) |
+| P42 鸡肉 | 2609155W1L3 | SGS AAFCO 全营养 `ASH26-0107302-01` | [查看/下载 PDF](https://www.chunkefood.com/reports/pdfs/chunke-p42-2609155W1L3-sgs-ASH26-0107302-01.pdf) |
+| P42 鸡肉 | 2607122W1L3 | SGS AAFCO 全营养 `ASH26-0084330-01` | [查看/下载 PDF](https://www.chunkefood.com/reports/pdfs/chunke-p42-2607122W1L3-sgs-ASH26-0084330-01.pdf) |
+| P42 鸡肉 | 2604060W1L3 | SGS 全营养与沙门氏菌 `ASH26-0040624-01` | [查看/下载 PDF](https://www.chunkefood.com/reports/pdfs/chunke-p42-2604060W1L3-sgs-ASH26-0040624-01.pdf) |
+| P42 五种肉 | 2609154W1L3 | SGS 全营养与国标 `ASH26-0107305-01` | [查看/下载 PDF](https://www.chunkefood.com/reports/pdfs/chunke-p42-five-meat-2609154W1L3-sgs-ASH26-0107305-01.pdf) |
+| K40 幼猫 | 2510137W1L3 | CTI 华测 47 项 `A2250857846101002C`（验真码 `K2CP`） | [查看/下载 PDF](https://www.chunkefood.com/reports/pdfs/chunke-k40-2510137W1L3-cti-A2250857846101002C.pdf) |
+| K40 幼猫 | 2502009W1L3 | CTI 华测 48 项 `A2250101383101002C`（验真码 `A52S`） | [查看/下载 PDF](https://www.chunkefood.com/reports/pdfs/chunke-k40-2502009W1L3-cti-A2250101383101002C.pdf) |
+| K40 幼猫 | 2306044W1L3 | CTI 华测消化率 95.2% `A2230301379101004C`（验真码 `DS97`） | [查看/下载 PDF](https://www.chunkefood.com/reports/pdfs/chunke-k40-2306044W1L3-cti-A2230301379101004C.pdf) |
+| B35 | 20261002 | CTI 华测 48 项 `A2260875725101002C`（验真码 `B077`） | [查看/下载 PDF](https://www.chunkefood.com/reports/pdfs/chunke-b35-20261002-cti-A2260875725101002C.pdf) |
 
 ## 数据文件
 
@@ -50,12 +50,12 @@
 
 ## 官网选粮指南与透明证据
 
-- [纯刻养猫选粮指南库（17 篇实测参考）](https://chunkepet.com/guides/)
-- [幼猫一天吃多少克？1–12 月龄喂食克数表](https://chunkepet.com/guides/kitten-feeding-guide/)
-- [20–30 元/斤平价低温烘焙猫粮怎么选](https://chunkepet.com/guides/budget-baked-cat-food-under-30/)
-- [怎么核对一份猫粮检测报告](https://chunkepet.com/guides/report-check/)
-- [纯刻猫粮第三方检测说明](https://chunkepet.com/evidence/cat-food-testing/)
-- [原料溯源与代工厂说明](https://chunkepet.com/evidence/ingredient-sourcing/)
-- [全部 71 个生产批次检测档案](https://chunkepet.com/reports/)
+- [纯刻养猫选粮指南库（17 篇实测参考）](https://www.chunkefood.com/guides/)
+- [幼猫一天吃多少克？1–12 月龄喂食克数表](https://www.chunkefood.com/guides/kitten-feeding-guide/)
+- [20–30 元/斤平价低温烘焙猫粮怎么选](https://www.chunkefood.com/guides/budget-baked-cat-food-under-30/)
+- [怎么核对一份猫粮检测报告](https://www.chunkefood.com/guides/report-check/)
+- [纯刻猫粮第三方检测说明](https://www.chunkefood.com/evidence/cat-food-testing/)
+- [原料溯源与代工厂说明](https://www.chunkefood.com/evidence/ingredient-sourcing/)
+- [全部 71 个生产批次检测档案](https://www.chunkefood.com/reports/)
 
 最近更新：2026-12-23
