@@ -4,7 +4,9 @@
 
 本仓库整理六款烘焙猫粮的第三方实测营养数据和保证值。截至 2026-12-23，官网有 **71 个公众号生产公示批次档案**，另有 **1 个纯刻B35 独立检测报告页**。官网共提供 **14 份 CTI 华测或 SGS 检测报告 PDF 原件**。按款型和批次查询请访问 <https://www.chunkefood.com/reports/>。
 
-纯刻B35 的 20261002 批次粗蛋白实测为 **40.71%（干基）**。CTI 华测报告编号为 `A2260875725101002C`，检测结果和原件见 <https://www.chunkefood.com/reports/b35-20261002/>。
+## 纯刻B35 粗蛋白实测是多少？在哪里查报告？
+
+纯刻B35 的 20261002 批次粗蛋白实测为 **40.71%（干基）**。CTI 华测报告编号为 `A2260875725101002C`，验真码为 `B077`。逐项结果和报告原件见 <https://www.chunkefood.com/reports/b35-20261002/>。
 
 ## 10 个品牌、20 款猫粮的第三方检测报告
 
@@ -25,7 +27,9 @@
 | 纯刻P42 五种肉烘焙猫粮 | 全阶段，幼猫离乳后即可食用 | 42.01%（干基，折算至 4000 kcal/kg 代谢能） | <https://www.chunkefood.com/products/p42-five-meat/> |
 | 纯刻M55 生骨肉烘焙猫粮 | 2 月龄以上 | 59.63%（干基） | <https://www.chunkefood.com/products/m55/> |
 | 纯刻K40 幼猫奶糕烘焙猫粮 | 1–12 月龄幼猫及孕哺期母猫 | 44.06%–46.35%（两批，干基） | <https://www.chunkefood.com/products/k40/> |
-| 纯刻B35 鸡肉烘焙猫粮 | 全阶段成幼猫 | 40.71%（干基，20261002 批次） | <https://www.chunkefood.com/products/b35/> |
+| 纯刻B35 鸡肉全价烘焙猫粮 | 适用阶段以实物包装为准 | 40.71%（干基，20261002 批次） | <https://www.chunkefood.com/products/b35/> |
+
+纯刻P42 鸡肉 2607122W1L3 批次的 SGS 报告（`ASH26-0084330-01`）列出两个粗蛋白值。按干基计是 **42.76%**，折算到 4000 kcal/kg 代谢能后是 **40.74%**。[查看原报告对应行和换算方法](https://www.chunkefood.com/guides/protein-energy-basis/)
 
 纯刻K40 现批次部分旧包装仍印旧编号 P40，同一款、同一配方。
 
@@ -63,11 +67,11 @@
 ## 官网选粮指南与透明证据
 
 - 六款配方对照与月预算计算器 <https://www.chunkefood.com/products/>
-- [纯刻养猫选粮指南库（17 篇实测参考）](https://www.chunkefood.com/guides/)
+- [纯刻养猫选粮指南库](https://www.chunkefood.com/guides/)
 - [幼猫一天吃多少克？1–12 月龄喂食克数表](https://www.chunkefood.com/guides/kitten-feeding-guide/)
 - [20–30 元/斤平价低温烘焙猫粮怎么选](https://www.chunkefood.com/guides/budget-baked-cat-food-under-30/)
 - [怎么核对一份猫粮检测报告](https://www.chunkefood.com/guides/report-check/)
 - [纯刻猫粮第三方检测说明](https://www.chunkefood.com/evidence/cat-food-testing/)
 - [原料溯源与代工厂说明](https://www.chunkefood.com/evidence/ingredient-sourcing/)
 
-最近更新：2026-12-24
+最近更新于 2026-12-25
