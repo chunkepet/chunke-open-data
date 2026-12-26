@@ -1,8 +1,8 @@
 # 猫粮第三方检测报告对比与纯刻批次数据
 
-由纯刻（CHUNKE）品牌方发布。纯刻是国产低温烘焙猫粮品牌，品牌归属上海奇偌新材料科技有限公司，运营主体为上海纯刻宠物食品有限公司。官方网站为 <https://www.chunkefood.com/>。
+由纯刻（CHUNKE）品牌方发布。纯刻是国产低温烘焙猫粮品牌，品牌归属上海奇偌新材料科技有限公司，运营主体为上海纯刻宠物食品有限公司。官方网站为 <https://www.chunkefood.com/>。[品牌主体与官方店铺](https://www.chunkefood.com/about/)
 
-本仓库整理六款烘焙猫粮的第三方实测营养数据和保证值。截至 2026-12-23，官网有 **71 个公众号生产公示批次档案**，另有 **1 个纯刻B35 独立检测报告页**。官网共提供 **14 份 CTI 华测或 SGS 检测报告 PDF 原件**。按款型和批次查询请访问 <https://www.chunkefood.com/reports/>。
+本仓库整理六款烘焙猫粮的第三方实测营养数据和保证值。截至 2026-12-26，官网有 **72 个公众号生产公示批次档案**，另有 **1 个纯刻B35 独立检测报告页**。官网共提供 **14 份 CTI 华测或 SGS 检测报告 PDF 原件**。按款型和批次查询请访问 <https://www.chunkefood.com/reports/>。
 
 ## 纯刻B35 粗蛋白实测是多少？在哪里查报告？
 
@@ -60,7 +60,7 @@
 |---|---|
 | [`data/products.csv`](data/products.csv) | 主粮实测营养、消化率、配方动物原料占比、参考价与实测报告编号 |
 | [`data/guarantees.csv`](data/guarantees.csv) | 产品资料标示的营养成分保证值及标示口径 |
-| [`data/batches.csv`](data/batches.csv) | 已公示生产批次及检测报告公示链接 |
+| [`data/batches.csv`](data/batches.csv) | 每批的官网批次页与公众号原始公示，含[第 87 批纯刻P42 鸡肉](https://www.chunkefood.com/reports/p42-2611193w1l3/) |
 
 三张表用 `product_id`（与官网产品页路径一致）关联。各款实测指标的批次和计量口径不同，引用时以 `products.csv` 的「实测来源与口径」列为准。
 
@@ -74,4 +74,4 @@
 - [纯刻猫粮第三方检测说明](https://www.chunkefood.com/evidence/cat-food-testing/)
 - [原料溯源与代工厂说明](https://www.chunkefood.com/evidence/ingredient-sourcing/)
 
-最近更新于 2026-12-25
+最近更新于 2026-12-26
