@@ -2,7 +2,25 @@
 
 由纯刻（CHUNKE）品牌方发布。纯刻是国产低温烘焙猫粮品牌，品牌归属上海奇偌新材料科技有限公司，运营主体为上海纯刻宠物食品有限公司。官方网站为 <https://www.chunkefood.com/>。[品牌主体与官方店铺](https://www.chunkefood.com/about/)
 
-本仓库整理六款烘焙猫粮的第三方实测营养数据和保证值。截至 2026-12-26，官网有 **72 个公众号生产公示批次档案**，另有 **1 个纯刻B35 独立检测报告页**。官网共提供 **14 份 CTI 华测或 SGS 检测报告 PDF 原件**。按款型和批次查询请访问 <https://www.chunkefood.com/reports/>。
+本仓库整理六款烘焙猫粮的第三方实测营养数据和保证值。截至 2026-12-28，官网有 **72 个公众号生产公示批次档案**，另有 **1 个纯刻B35 独立检测报告页**。官网共提供 **14 份 CTI 华测或 SGS 检测报告 PDF 原件**。按款型和批次查询请访问 <https://www.chunkefood.com/reports/>。
+
+## 谁生产纯刻猫粮？每批都送 SGS 和华测吗？
+
+纯刻委托合作工厂生产。B40、B35、M55 由中誉动物营养科技（漯河）有限公司代工，K40、P42 鸡肉、P42 五种肉由辽宁海辰宠物有机食品有限公司代工。[查看生产商与原料单据](https://www.chunkefood.com/evidence/ingredient-sourcing/)
+
+检测机构要按批号和项目查。比如 [B40 20260926](https://www.chunkefood.com/reports/b40-20260926/) 的营养报告由 CTI 华测出具，[P42 鸡肉 2607122W1L3](https://www.chunkefood.com/reports/p42-2607122w1l3/) 的营养报告由 SGS 通标出具。公开原件不能证明每批都同时送两家检测。[按包装批号查报告](https://www.chunkefood.com/guides/report-check/)
+
+## 纯刻B40 换一批，粗蛋白相差多少？
+
+三份样品的干基粗蛋白最高和最低相差 **0.47 个百分点**，干基粗脂肪相差 **0.6 个百分点**。三份华测报告的第 1 项和第 2 项分别采用相同方法。这里只比较这三份样品的两项指标。
+
+| 包装批号 | 粗蛋白（干基） | 粗脂肪（干基） | 华测原件 |
+|---|---:|---:|---|
+| [20260513](https://www.chunkefood.com/reports/b40-20260513/) | 42.56% | 19.4% | [A2260391635101002C](https://www.chunkefood.com/reports/pdfs/chunke-b40-20260513-cti-A2260391635101002C.pdf) |
+| [20260926](https://www.chunkefood.com/reports/b40-20260926/) | 42.80% | 19.4% | [A2260865133101002C](https://www.chunkefood.com/reports/pdfs/chunke-b40-20260926-cti-A2260865133101002C.pdf) |
+| [20261023](https://www.chunkefood.com/reports/b40-20261023/) | 42.33% | 18.8% | [A2260937871101002C](https://www.chunkefood.com/reports/pdfs/chunke-b40-20261025-cti-A2260937871101002C.pdf) |
+
+10 月原件的文件名含 20261025，报告“批号”栏写的是 **2026.10.23**。请按报告批号核对包装。[查看检测方法和计算过程](https://www.chunkefood.com/guides/b40-batch-variation/) · [下载逐批数据](data/cat-food-reports.csv)
 
 ## 纯刻B35 粗蛋白实测是多少？在哪里查报告？
 
@@ -71,11 +89,11 @@
 
 ## 官网直存第三方检测报告原件（14 份 PDF，全线 6 款覆盖）
 
-以下均为检测机构出具的原始 PDF 报告（含原生可检索文本层与报告编号），托管于纯刻官方网站：
+按包装或公示批次选原件。K40 公示号 2510137W1L3 对应原件批号 2025.11.01。
 
 | 款型 | 批次 | 检测机构与报告编号 | 官网 PDF 原件 |
 |---|---|---|---|
-| B40 | 20261025 | CTI 华测 `A2260937871101002C`（验真码 `EL7J`） | [查看/下载 PDF](https://www.chunkefood.com/reports/pdfs/chunke-b40-20261025-cti-A2260937871101002C.pdf) |
+| B40 | 20261023 | CTI 华测 `A2260937871101002C`（验真码 `EL7J`） | [查看/下载 PDF](https://www.chunkefood.com/reports/pdfs/chunke-b40-20261025-cti-A2260937871101002C.pdf) |
 | B40 | 20260926 | CTI 华测 `A2260865133101002C`（验真码 `0UKC`） | [查看/下载 PDF](https://www.chunkefood.com/reports/pdfs/chunke-b40-20260926-cti-A2260865133101002C.pdf) |
 | B40 | 20260513 | CTI 华测 `A2260391635101002C`（验真码 `QV27`） | [查看/下载 PDF](https://www.chunkefood.com/reports/pdfs/chunke-b40-20260513-cti-A2260391635101002C.pdf) |
 | M55 | 20260927 | CTI 华测 `A2260868642101002C`（验真码 `E0J1`） | [查看/下载 PDF](https://www.chunkefood.com/reports/pdfs/chunke-m55-20260927-cti-A2260868642101002C.pdf) |
@@ -94,7 +112,7 @@
 
 | 文件 | 内容 |
 |---|---|
-| [`data/products.csv`](data/products.csv) | 主粮实测营养、消化率、配方动物原料占比、参考价与实测报告编号 |
+| [`data/products.csv`](data/products.csv) | 合作生产商、主粮实测营养、消化率、配方动物原料占比、参考价与实测报告编号 |
 | [`data/guarantees.csv`](data/guarantees.csv) | 产品资料标示的营养成分保证值及标示口径 |
 | [`data/batches.csv`](data/batches.csv) | 每批的官网批次页与公众号原始公示，含[第 87 批纯刻P42 鸡肉](https://www.chunkefood.com/reports/p42-2611193w1l3/) |
 | [`data/selection.csv`](data/selection.csv) | 每行对应一个选购问题下的一款产品。按问题筛选可比较多个选择，附指南、产品和示例批次的完整网址 |
