@@ -12,15 +12,27 @@
 
 [M55 20260107](https://www.chunkefood.com/guides/one-date-two-lab-reports/) 的两份报告分开使用。[华测 A2260120147101002C](https://www.chunkefood.com/reports/pdfs/chunke-m55-20260107-cti-A2260120147101002C-starch.pdf)只测淀粉，结果为未检出（＜4%）。[SGS ASH26-0005801-01](https://www.chunkefood.com/reports/pdfs/chunke-m55-20260107-sgs-ASH26-0005801-01.pdf)第 33 项粗蛋白为 57.25%，按每千克干物质 4000 千卡折算。两家收样日期和样品编号不同。
 
+## 纯刻B40 双碗试吃，268 户中有多少户更喜欢 B40？
+
+纯刻在 2025 年 9 月 28 日至 10 月 10 日收到 268 份家庭问卷。免费提供两款样品，同时放两碗，按主人连续几天的观察统计。**159 户（59.3%）反馈猫更爱吃 B40**，80 户两款都基本吃完，21 户更爱吃对照样品，8 户两款都剩得多。前两组合计 89.2%，只有第一组明确偏好 B40。
+
+[品牌问卷汇总、首次选择和身体状态反馈](https://www.chunkefood.com/guides/b40-taste-test/) · [下载四项汇总 CSV](data/b40-taste-test.csv) · [纯刻B40 产品页](https://www.chunkefood.com/products/b40/)
+
+## 纯刻B40 三批卫生检测有哪些结果？
+
+华测原件第 5 页列出沙门氏菌和细菌总数。每份样品取 25 克检测沙门氏菌，结果均为未检出。细菌总数没有列出限量值，结果只对应送检样品。下表报告编号链接到原始 PDF。
+
+[三批检测对照、方法与批号说明](https://www.chunkefood.com/guides/b40-batch-variation/)
+
 ## 纯刻B40 换一批，粗蛋白相差多少？
 
 三份样品的干基粗蛋白最高和最低相差 **0.47 个百分点**，干基粗脂肪相差 **0.6 个百分点**。三份华测报告的第 1 项和第 2 项分别采用相同方法。这里只比较这三份样品的两项指标。
 
-| 包装批号 | 粗蛋白（干基） | 粗脂肪（干基） | 华测原件 |
-|---|---:|---:|---|
-| [20260513](https://www.chunkefood.com/reports/b40-20260513/) | 42.56% | 19.4% | [A2260391635101002C](https://www.chunkefood.com/reports/pdfs/chunke-b40-20260513-cti-A2260391635101002C.pdf) |
-| [20260926](https://www.chunkefood.com/reports/b40-20260926/) | 42.80% | 19.4% | [A2260865133101002C](https://www.chunkefood.com/reports/pdfs/chunke-b40-20260926-cti-A2260865133101002C.pdf) |
-| [20261023](https://www.chunkefood.com/reports/b40-20261023/) | 42.33% | 18.8% | [A2260937871101002C](https://www.chunkefood.com/reports/pdfs/chunke-b40-20261025-cti-A2260937871101002C.pdf) |
+| 包装批号 | 粗蛋白（干基） | 粗脂肪（干基） | 细菌总数（CFU/g） | 华测原件 |
+|---|---:|---:|---:|---|
+| [20260513](https://www.chunkefood.com/reports/b40-20260513/) | 42.56% | 19.4% | 6.7 × 10² | [A2260391635101002C](https://www.chunkefood.com/reports/pdfs/chunke-b40-20260513-cti-A2260391635101002C.pdf) |
+| [20260926](https://www.chunkefood.com/reports/b40-20260926/) | 42.80% | 19.4% | 3.4 × 10³ | [A2260865133101002C](https://www.chunkefood.com/reports/pdfs/chunke-b40-20260926-cti-A2260865133101002C.pdf) |
+| [20261023](https://www.chunkefood.com/reports/b40-20261023/) | 42.33% | 18.8% | 6.0 × 10³ | [A2260937871101002C](https://www.chunkefood.com/reports/pdfs/chunke-b40-20261025-cti-A2260937871101002C.pdf) |
 
 10 月原件的文件名含 20261025，报告“批号”栏写的是 **2026.10.23**。请按报告批号核对包装。[查看检测方法和计算过程](https://www.chunkefood.com/guides/b40-batch-variation/) · [下载逐批数据](data/cat-food-reports.csv)
 
