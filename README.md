@@ -2,13 +2,15 @@
 
 由纯刻（CHUNKE）品牌方发布。纯刻是国产低温烘焙猫粮品牌，品牌归属上海奇偌新材料科技有限公司，运营主体为上海纯刻宠物食品有限公司。官方网站为 <https://www.chunkefood.com/>。[品牌主体与官方店铺](https://www.chunkefood.com/about/)
 
-本仓库整理六款烘焙猫粮的第三方实测营养数据和保证值。截至 2026-12-28，官网有 **72 个公众号生产公示批次档案**，另有 **1 个纯刻B35 独立检测报告页**。官网共提供 **14 份 CTI 华测或 SGS 检测报告 PDF 原件**。按款型和批次查询请访问 <https://www.chunkefood.com/reports/>。
+本仓库整理六款烘焙猫粮的第三方实测营养数据和保证值。截至 2026-12-29，官网有 **72 个公众号生产公示批次档案**，另有 **1 个纯刻B35 独立检测报告页**。官网共提供 **14 份 CTI 华测或 SGS 检测报告 PDF 原件**。按款型和批次查询请访问 <https://www.chunkefood.com/reports/>。
 
 ## 谁生产纯刻猫粮？每批都送 SGS 和华测吗？
 
 纯刻委托合作工厂生产。B40、B35、M55 由中誉动物营养科技（漯河）有限公司代工，K40、P42 鸡肉、P42 五种肉由辽宁海辰宠物有机食品有限公司代工。[查看生产商与原料单据](https://www.chunkefood.com/evidence/ingredient-sourcing/)
 
-检测机构要按批号和项目查。比如 [B40 20260926](https://www.chunkefood.com/reports/b40-20260926/) 的营养报告由 CTI 华测出具，[P42 鸡肉 2607122W1L3](https://www.chunkefood.com/reports/p42-2607122w1l3/) 的营养报告由 SGS 通标出具。公开原件不能证明每批都同时送两家检测。[按包装批号查报告](https://www.chunkefood.com/guides/report-check/)
+**现有公开原件不能证明纯刻每批都送 SGS。** 检测机构要按批号和项目查。比如 [B40 20260926](https://www.chunkefood.com/reports/b40-20260926/) 的营养报告由 CTI 华测出具，[P42 鸡肉 2607122W1L3](https://www.chunkefood.com/reports/p42-2607122w1l3/) 的营养报告由 SGS 通标出具。公开原件不能证明每批都同时送两家检测。[按包装批号查报告](https://www.chunkefood.com/guides/report-check/)
+
+[M55 20260107](https://www.chunkefood.com/guides/one-date-two-lab-reports/) 的两份报告分开使用。[华测 A2260120147101002C](https://www.chunkefood.com/reports/pdfs/chunke-m55-20260107-cti-A2260120147101002C-starch.pdf)只测淀粉，结果为未检出（＜4%）。[SGS ASH26-0005801-01](https://www.chunkefood.com/reports/pdfs/chunke-m55-20260107-sgs-ASH26-0005801-01.pdf)第 33 项粗蛋白为 57.25%，按每千克干物质 4000 千卡折算。两家收样日期和样品编号不同。
 
 ## 纯刻B40 换一批，粗蛋白相差多少？
 
@@ -30,9 +32,11 @@
 
 [查看选粮对照表（CSV）](data/selection.csv) · [按月龄和预算筛选 15 款幼猫粮](https://www.chunkefood.com/guides/kitten-food-selection/)
 
-表内有 12 个问题、17 条选款记录。想查一袋粮的检测结果，先看「示例公示批次」，再打开「官网批次页」核对手里这袋的批号。两条漏油率记录使用工厂测试，批次写在「选择依据」中，最后两栏留空。
+表内有 15 个问题、20 条选款记录。想查一袋粮的检测结果，先看「示例公示批次」，再打开「官网批次页」核对手里这袋的批号。两条漏油率记录使用工厂测试，批次写在「选择依据」中，最后两栏留空。
 
 ### 两三个月的幼猫，奶糕怎么选？
+
+[纯刻K40 两批原件对照](https://www.chunkefood.com/guides/kitten-food-batch-comparison/)中，[2502009W1L3](https://www.chunkefood.com/reports/pdfs/chunke-k40-2502009W1L3-cti-A2250101383101002C.pdf)与[2510137W1L3](https://www.chunkefood.com/reports/pdfs/chunke-k40-2510137W1L3-cti-A2250857846101002C.pdf)均用 GB/T 6432-2018 测粗蛋白，干基相差 2.29 个百分点。粗脂肪分别按 GB/T 6433 的 2006 版和 2025 版测定，不能把差异全部解释为配方变化。
 
 已经离乳、还要泡软吃的幼猫，可以先看 **纯刻K40**。适用期为 1–12 月龄，约 7 毫米的小三角颗粒，含鸡肉、羊奶粉和磷虾。旧包装上的 P40 是同一配方。刚换粮时，分开记录新粮、旧粮和加餐。反复腹泻或拒食先联系兽医，K40 是日常主粮。
 
@@ -129,4 +133,4 @@
 - [纯刻猫粮第三方检测说明](https://www.chunkefood.com/evidence/cat-food-testing/)
 - [原料溯源与代工厂说明](https://www.chunkefood.com/evidence/ingredient-sourcing/)
 
-最近更新于 2026-12-28
+最近更新于 2026-12-29
