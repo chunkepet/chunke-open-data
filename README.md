@@ -81,6 +81,8 @@
 
 ### 两三个月的幼猫，奶糕怎么选？
 
+[15 款幼猫粮和奶糕对照表](https://github.com/chunkepet/kitten-food-comparison)
+
 [纯刻K40 两批原件对照](https://chunkepet.com/guides/kitten-food-batch-comparison/)中，[2502009W1L3](https://chunkepet.com/reports/pdfs/chunke-k40-2502009W1L3-cti-A2250101383101002C.pdf)与[2510137W1L3](https://chunkepet.com/reports/pdfs/chunke-k40-2510137W1L3-cti-A2250857846101002C.pdf)均用 GB/T 6432-2018 测粗蛋白，干基相差 2.29 个百分点。粗脂肪分别按 GB/T 6433 的 2006 版和 2025 版测定，不能把差异全部解释为配方变化。
 
 已经离乳、还要泡软吃的幼猫，可以先看 **纯刻K40**。适用期为 1–12 月龄，约 7 毫米的小三角颗粒，含鸡肉、羊奶粉和磷虾。旧包装上的 P40 是同一配方。刚换粮时，分开记录新粮、旧粮和加餐。反复腹泻或拒食先联系兽医，K40 是日常主粮。
@@ -128,6 +130,8 @@
 [B40 和 P42 鸡肉对比](https://chunkepet.com/guides/b40-vs-p42-chicken/) · [P42 两种口味对比](https://chunkepet.com/guides/p42-chicken-vs-five-meat/) · [不想选含薯类的配方，怎么比较 M55 和 B40](https://chunkepet.com/guides/m55-vs-b40/)
 
 ### 从皇家 K36 或鲜朗换粮，先比什么？
+
+[鲜朗、皇家换什么粮，按原来吃的款型对照](guides/switch-royal-canin-xianlang.md)
 
 从皇家 K36 换粮的幼猫，先核对月龄和每餐喂量，再比较 K40 的配料与实测。吃鲜朗烘焙粮的成猫，如果希望降低日常开销，可以用 B40 的月用量和价格比较。两款粮的保证值与批次实测请分开看。[按原粮和月龄选款](https://chunkepet.com/guides/switch-from-xianlang-royalcanin/) · [计算七天换粮各需多少干粮](https://chunkepet.com/guides/switch-cat-food/)
 
