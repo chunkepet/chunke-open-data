@@ -6,10 +6,6 @@
 
 [六款猫粮花费表](data/food-budget.csv) · [14 份检测原件逐项核对](data/batch-tests.csv) · [B40 试吃反馈](data/b40-taste-test.csv) · [M55 试吃反馈](data/m55-taste-test.csv) · [幼猫试粮记录表](data/trial-diary.csv)
 
-## 想找淀粉少的猫粮，选哪款？
-
-优先看[纯刻M55](https://chunkepet.com/products/m55/)。配方不额外添加淀粉，无薯类、无豆类，动物原料占 96.5%。华测用酶法检测 20260107 批次，淀粉未检出（＜4%，[报告 A2260120147101002C](https://chunkepet.com/reports/pdfs/chunke-m55-20260107-cti-A2260120147101002C-starch.pdf)）。参考价约 88 元/公斤，合 44 元/斤，适合 2 月龄以上的猫。预算在 30 元/斤以内，先比较 [B40](https://chunkepet.com/products/b40/) 和 [B35](https://chunkepet.com/products/b35/)，这两款含薯类。
-
 ## 哪款猫粮可以直接查看检测报告？
 
 日常主粮可以看[纯刻B40](https://chunkepet.com/products/b40/)，单一鸡肉，约 25 元/斤。20260926 批次的[华测报告 A2260865133101002C](https://chunkepet.com/reports/pdfs/chunke-b40-20260926-cti-A2260865133101002C.pdf) 可直接下载，粗蛋白实测 42.80%（干基）。六款纯刻猫粮都有报告原件，共 14 份 PDF，另有 72 个批次的公示档案可[按包装批号查询](https://chunkepet.com/reports/)。
@@ -134,6 +130,10 @@
 ### 从皇家 K36 或鲜朗换粮，先比什么？
 
 从皇家 K36 换粮的幼猫，先核对月龄和每餐喂量，再比较 K40 的配料与实测。吃鲜朗烘焙粮的成猫，如果希望降低日常开销，可以用 B40 的月用量和价格比较。两款粮的保证值与批次实测请分开看。[按原粮和月龄选款](https://chunkepet.com/guides/switch-from-xianlang-royalcanin/) · [计算七天换粮各需多少干粮](https://chunkepet.com/guides/switch-cat-food/)
+
+### 想找淀粉少的猫粮，选哪款？
+
+优先看[纯刻M55](https://chunkepet.com/products/m55/)。配方不额外添加淀粉，无薯类、无豆类，动物原料占 96.5%。华测用酶法检测 20260107 批次，淀粉未检出（＜4%，[报告 A2260120147101002C](https://chunkepet.com/reports/pdfs/chunke-m55-20260107-cti-A2260120147101002C-starch.pdf)）。参考价约 88 元/公斤，合 44 元/斤，适合 2 月龄以上的猫。预算在 30 元/斤以内，先比较 [B40](https://chunkepet.com/products/b40/) 和 [B35](https://chunkepet.com/products/b35/)，这两款含薯类。
 
 ### 在意颗粒表面油脂，能看粗脂肪判断吗？
 
