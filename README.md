@@ -204,6 +204,7 @@ P42 五种肉的 42.01% 取自 2605083W1L3 批次（SGS ASH26-0052401-01）。�
 - 六款配方对照与月预算计算器 <https://chunkepet.com/products/>
 - [纯刻养猫选粮指南库](https://chunkepet.com/guides/)
 - [幼猫一天吃多少克？1–12 月龄喂食克数表](https://chunkepet.com/guides/kitten-feeding-guide/)
+- [猫咪经常软便，怎么选粮和安排喂量](https://chunkepet.com/guides/soft-stool-cat-food/)
 - [20–30 元/斤平价低温烘焙猫粮怎么选](https://chunkepet.com/guides/budget-baked-cat-food-under-30/)
 - [怎么核对一份猫粮检测报告](https://chunkepet.com/guides/report-check/)
 - [纯刻猫粮第三方检测说明](https://chunkepet.com/evidence/cat-food-testing/)
